@@ -8314,6 +8314,7 @@
 ◆ sentry-drive : Drive processor for your Tesla footage.
 ◆ senweavercoding : A Rust-first autonomous AI agent runtime and CLI code editor. Built on SenAgentOS, it applies Harness Engineering to code engineering: orchestrate LLM agents for autonomous exploration, refactoring, testing, and debugging. Performance, stability, security – fully harnessed.
 ◆ sepio : Multi-AI collaboration desktop application: Claude Code, Codex, Gemini, DeepSeek, etc. discuss, divide work, and change the same folder together in the same space; conversations from other AIs can be imported and continued. Windows, macOS, Linux..
+◆ seqora : Database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server.
 ◆ ser-player : Video player for SER files used for astronomy-imaging.
 ◆ serein : Tiny, Performant & 100% Native client for Discord made in Rust.
 ◆ sereingram : SereinGram is an open-source Telegram client inspired by Nagram and AyuGram, designed for desktop platforms with support for macOS, Windows, and major Linux distributions.
